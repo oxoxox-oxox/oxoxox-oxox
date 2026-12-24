@@ -9,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 
@@ -107,7 +108,23 @@ def _card_shell(title: str, subtitle: str) -> list[str]:
     ]
 
 
-def stats_svg(username: str, user: dict[str, Any], repositories: list[dict[str, Any]]) -> str:
+def search_total_count(query: str, token: str) -> int:
+    """Return the GitHub search total_count for an issue/PR query."""
+    result = github_get(
+        f"{API_URL}/search/issues?q={quote(query)}&per_page=1", token
+    )
+    if not isinstance(result, dict) or not isinstance(result.get("total_count"), int):
+        raise RuntimeError(f"GitHub API returned invalid search count for {query}")
+    return result["total_count"]
+
+
+def stats_svg(
+    username: str,
+    user: dict[str, Any],
+    repositories: list[dict[str, Any]],
+    pr_count: int = 0,
+    issue_count: int = 0,
+) -> str:
     stars = sum(
         repository.get("stargazers_count", 0)
         for repository in repositories
@@ -116,8 +133,8 @@ def stats_svg(username: str, user: dict[str, Any], repositories: list[dict[str, 
     values = (
         ("Total Stars", stars),
         ("Public Repos", user.get("public_repos", 0)),
-        ("Followers", user.get("followers", 0)),
-        ("Following", user.get("following", 0)),
+        ("Total PRs", pr_count),
+        ("Total Issues", issue_count),
     )
     lines = _card_shell(f"~/{username}/stats", "github.api")
     for index, (label, value) in enumerate(values):
@@ -170,10 +187,13 @@ def main() -> None:
         raise RuntimeError("GitHub API returned invalid user data")
     repositories = get_repositories(username, token)
     totals = language_totals(repositories, token)
+    pr_count = search_total_count(f"author:{username} type:pr", token)
+    issue_count = search_total_count(f"author:{username} type:issue", token)
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     (ASSETS_DIR / "readme-stats.svg").write_text(
-        stats_svg(username, user, repositories), encoding="utf-8"
+        stats_svg(username, user, repositories, pr_count, issue_count),
+        encoding="utf-8",
     )
     (ASSETS_DIR / "readme-langs.svg").write_text(
         languages_svg(totals), encoding="utf-8"
