@@ -1,35 +1,48 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='520' height='240'>
 <defs>
 <style>
-.title{font:600 18px 'Segoe UI', Arial, sans-serif;fill:#1f2a44}
-.label{font:500 13px 'Segoe UI', Arial, sans-serif;fill:#334155}
-.percent{font:600 12px 'Segoe UI', Arial, sans-serif;fill:#0f172a}
+.title{font:700 15px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#7aa2f7}
+.sub{font:500 12px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#565f89}
+.label{font:500 13px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#a9b1d6}
+.value{font:700 14px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#7dcfff}
+.percent{font:600 12px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#c0caf5}
 </style>
 </defs>
-<rect x='0' y='0' width='520' height='240' rx='14' fill='#f7f9fc' stroke='#d8dee9'/>
-<text x='22' y='40' class='title'>Top Languages</text>
-<text x='22' y='62' class='label'>Python</text>
-<rect x='172' y='50' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='50' width='127' height='10' rx='5' fill='#ef4444'/>
-<text x='440' y='59' class='percent'>48.9%</text>
-<text x='22' y='88' class='label'>ASP.NET</text>
-<rect x='172' y='76' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='76' width='24' height='10' rx='5' fill='#f59e0b'/>
-<text x='440' y='85' class='percent'>9.3%</text>
-<text x='22' y='114' class='label'>TypeScript</text>
-<rect x='172' y='102' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='102' width='20' height='10' rx='5' fill='#10b981'/>
-<text x='440' y='111' class='percent'>7.6%</text>
-<text x='22' y='140' class='label'>HTML</text>
-<rect x='172' y='128' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='128' width='16' height='10' rx='5' fill='#3b82f6'/>
-<text x='440' y='137' class='percent'>6.0%</text>
-<text x='22' y='166' class='label'>C</text>
-<rect x='172' y='154' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='154' width='10' height='10' rx='5' fill='#8b5cf6'/>
-<text x='440' y='163' class='percent'>4.0%</text>
-<text x='22' y='192' class='label'>JavaScript</text>
-<rect x='172' y='180' width='260' height='10' rx='5' fill='#e5e7eb'/>
-<rect x='172' y='180' width='10' height='10' rx='5' fill='#ec4899'/>
-<text x='440' y='189' class='percent'>3.8%</text>
+<rect x='0.5' y='0.5' width='519' height='239' rx='12' fill='#1a1b26' stroke='#292e42'/>
+<circle cx='22' cy='24' r='5' fill='#f7768e'/>
+<circle cx='38' cy='24' r='5' fill='#e0af68'/>
+<circle cx='54' cy='24' r='5' fill='#9ece6a'/>
+<text x='72' y='29' class='title'>~/languages</text>
+<text x='498' y='29' text-anchor='end' class='sub'>top-6</text>
+<line x1='20' y1='46' x2='500' y2='46' stroke='#24283b' stroke-width='1'/>
+<circle cx='28' cy='70' r='4' fill='#7aa2f7'/>
+<text x='40' y='74' class='label'>Python</text>
+<rect x='185' y='65' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='65' width='122' height='8' rx='4' fill='#7aa2f7'/>
+<text x='498' y='74' text-anchor='end' class='percent'>48.9%</text>
+<circle cx='28' cy='97' r='4' fill='#7dcfff'/>
+<text x='40' y='101' class='label'>ASP.NET</text>
+<rect x='185' y='92' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='92' width='23' height='8' rx='4' fill='#7dcfff'/>
+<text x='498' y='101' text-anchor='end' class='percent'>9.3%</text>
+<circle cx='28' cy='124' r='4' fill='#bb9af7'/>
+<text x='40' y='128' class='label'>TypeScript</text>
+<rect x='185' y='119' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='119' width='19' height='8' rx='4' fill='#bb9af7'/>
+<text x='498' y='128' text-anchor='end' class='percent'>7.6%</text>
+<circle cx='28' cy='151' r='4' fill='#9ece6a'/>
+<text x='40' y='155' class='label'>HTML</text>
+<rect x='185' y='146' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='146' width='15' height='8' rx='4' fill='#9ece6a'/>
+<text x='498' y='155' text-anchor='end' class='percent'>6.0%</text>
+<circle cx='28' cy='178' r='4' fill='#e0af68'/>
+<text x='40' y='182' class='label'>C</text>
+<rect x='185' y='173' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='173' width='10' height='8' rx='4' fill='#e0af68'/>
+<text x='498' y='182' text-anchor='end' class='percent'>4.0%</text>
+<circle cx='28' cy='205' r='4' fill='#f7768e'/>
+<text x='40' y='209' class='label'>JavaScript</text>
+<rect x='185' y='200' width='250' height='8' rx='4' fill='#24283b'/>
+<rect x='185' y='200' width='10' height='8' rx='4' fill='#f7768e'/>
+<text x='498' y='209' text-anchor='end' class='percent'>3.8%</text>
 </svg>

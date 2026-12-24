@@ -1,19 +1,34 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='520' height='190'>
+<svg xmlns='http://www.w3.org/2000/svg' width='520' height='240'>
 <defs>
 <style>
-.title{font:600 18px 'Segoe UI', Arial, sans-serif;fill:#1f2a44}
-.label{font:500 14px 'Segoe UI', Arial, sans-serif;fill:#334155}
-.value{font:600 14px 'Segoe UI', Arial, sans-serif;fill:#0f172a}
+.title{font:700 15px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#7aa2f7}
+.sub{font:500 12px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#565f89}
+.label{font:500 13px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#a9b1d6}
+.value{font:700 14px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#7dcfff}
+.percent{font:600 12px 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;fill:#c0caf5}
 </style>
 </defs>
-<rect x='0' y='0' width='520' height='190' rx='14' fill='#f7f9fc' stroke='#d8dee9'/>
-<text x='22' y='40' class='title'>oxoxox-oxox - Stats</text>
-<text x='22' y='62' class='label'>Total Stars</text>
-<text x='498' y='62' text-anchor='end' class='value'>20</text>
-<text x='22' y='90' class='label'>Public Repos</text>
-<text x='498' y='90' text-anchor='end' class='value'>42</text>
-<text x='22' y='118' class='label'>Followers</text>
-<text x='498' y='118' text-anchor='end' class='value'>12</text>
-<text x='22' y='146' class='label'>Following</text>
-<text x='498' y='146' text-anchor='end' class='value'>20</text>
+<rect x='0.5' y='0.5' width='519' height='239' rx='12' fill='#1a1b26' stroke='#292e42'/>
+<circle cx='22' cy='24' r='5' fill='#f7768e'/>
+<circle cx='38' cy='24' r='5' fill='#e0af68'/>
+<circle cx='54' cy='24' r='5' fill='#9ece6a'/>
+<text x='72' y='29' class='title'>~/oxoxox-oxox/stats</text>
+<text x='498' y='29' text-anchor='end' class='sub'>github.api</text>
+<line x1='20' y1='46' x2='500' y2='46' stroke='#24283b' stroke-width='1'/>
+<rect x='22' y='68' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
+<circle cx='36' cy='82' r='4' fill='#e0af68'/>
+<text x='50' y='86' class='label'>Total Stars</text>
+<text x='486' y='87' text-anchor='end' class='value'>20</text>
+<rect x='22' y='106' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
+<circle cx='36' cy='120' r='4' fill='#7aa2f7'/>
+<text x='50' y='124' class='label'>Public Repos</text>
+<text x='486' y='125' text-anchor='end' class='value'>42</text>
+<rect x='22' y='144' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
+<circle cx='36' cy='158' r='4' fill='#9ece6a'/>
+<text x='50' y='162' class='label'>Followers</text>
+<text x='486' y='163' text-anchor='end' class='value'>12</text>
+<rect x='22' y='182' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
+<circle cx='36' cy='196' r='4' fill='#bb9af7'/>
+<text x='50' y='200' class='label'>Following</text>
+<text x='486' y='201' text-anchor='end' class='value'>20</text>
 </svg>
