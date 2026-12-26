@@ -22,7 +22,7 @@
 <rect x='22' y='106' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
 <circle cx='36' cy='120' r='4' fill='#7aa2f7'/>
 <text x='50' y='124' class='label'>Public Repos</text>
-<text x='486' y='125' text-anchor='end' class='value'>42</text>
+<text x='486' y='125' text-anchor='end' class='value'>43</text>
 <rect x='22' y='144' width='476' height='28' rx='6' fill='#24283b' fill-opacity='0.45'/>
 <circle cx='36' cy='158' r='4' fill='#9ece6a'/>
 <text x='50' y='162' class='label'>Total PRs</text>
